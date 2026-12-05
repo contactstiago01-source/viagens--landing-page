@@ -1,66 +1,22 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Viagem</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+# TripMe — Landing Page de Viagens
 
-    <!-- NAV -->
-    <nav id="home">
-        <h2>TripMe</h2>
-        <ul>
-            <li><a href="#trip">MinhaViagem</a></li>
-            <li><a href="#meet">NosEncontre</a></li>
-            <li><a href="#advice">Conselhos</a></li>
-        </ul>
-    </nav>
+Projeto conceitual de landing page para apresentação de destinos turísticos e conteúdo de inspiração para viagens.
 
-    <!-- MAIN COM BANNER -->
-    <main>
-        <section class="banner">
-            <div class="overlay">
-                <h1>Descubra Lugares Incríveis</h1>
-                <p>Explore vilarejos europeus e destinos únicos</p>
-            </div>
-        </section>
-    </main>
+## Seções
+- Banner de apresentação;
+- Minha Viagem;
+- Nos Encontre;
+- Conselhos.
 
-    <!-- SEÇÃO 1 -->
-    <section id="trip" class="section">
-        <h2>MinhaViagem</h2>
-        <p>
-            Descubra destinos encantadores ao redor do mundo, com paisagens únicas,
-            cultura rica e experiências inesquecíveis.
-        </p>
-        <a href="#home" class="btn">Voltar ao topo</a>
-    </section>
+## Estrutura
+- `index.html` — estrutura da página.
+- `style.css` — folha de estilos referenciada no HTML.
 
-    <!-- SEÇÃO 2 -->
-    <section id="meet" class="section">
-        <h2>NosEncontre</h2>
-        <p>
-            Estamos prontos para ajudar você a planejar sua próxima aventura.
-            Entre em contato conosco e comece sua jornada!
-        </p>
-        <a href="#home" class="btn">Voltar ao topo</a>
-    </section>
+## Observação
+O repositório original continha o HTML salvo com o nome `README.md` e não possuía `style.css`. O conteúdo HTML foi preservado em `index.html`. Para concluir a apresentação visual, adicione a folha de estilos.
 
-    <!-- SEÇÃO 3 -->
-    <section id="advice" class="section">
-        <h2>Conselhos</h2>
-        <p>
-            Planeje com antecedência, explore a cultura local e aproveite cada momento da sua viagem.
-        </p>
-        <a href="#home" class="btn">Voltar ao topo</a>
-    </section>
+## Executar
+Abra `index.html` em um navegador. Sem `style.css`, a página funciona, mas será exibida sem a identidade visual personalizada.
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 TripMe - Todos os direitos reservados</p>
-    </footer>
-
-</body>
-</html>
+---
+Projeto de estudo — Tiago Caetano Melo.
