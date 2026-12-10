@@ -3,9 +3,9 @@
 **Categoria:** Projeto acadêmico  
 **Área:** Desenvolvimento Web | HTML e CSS
 
-Projeto de estudo voltado à estruturação de uma landing page temática de viagens. O exercício trabalha a organização de conteúdo em seções e a construção de uma página de apresentação.
+Projeto de estudo voltado à estruturação de uma landing page temática de viagens. O exercício trabalha organização de conteúdo em seções, navegação por âncoras e apresentação responsiva.
 
-## Seções planejadas no projeto
+## Seções
 
 - Banner de apresentação.
 - Minha Viagem.
@@ -15,25 +15,31 @@ Projeto de estudo voltado à estruturação de uma landing page temática de via
 ## Tecnologias e conceitos
 
 - HTML5 e estrutura semântica.
-- Organização de conteúdo em seções.
-- Fundamentos de layout e apresentação visual.
-- Separação entre estrutura HTML e estilos CSS.
+- CSS3, layout responsivo e variáveis CSS.
+- Navegação por âncoras.
+- Estados de foco para navegação por teclado.
+- Organização visual e hierarquia de conteúdo.
 
-## Estrutura atual
+## Estrutura
 
 ```text
 viagens--landing-page/
 ├── index.html
+├── style.css
 └── README.md
 ```
 
+## Executar localmente
+
+1. Clone o repositório.
+2. Abra a pasta do projeto.
+3. Abra `index.html` no navegador.
+
+Não há dependências ou processo de build nesta versão. A imagem de fundo do banner é carregada de um serviço externo e requer conexão com a internet; o restante da página funciona localmente.
+
 ## Estado do projeto
 
-O arquivo HTML está preservado. **A folha de estilos CSS ainda não foi adicionada ao repositório**, portanto a apresentação visual está incompleta. Esta observação documenta o estado real do código, sem indicar funcionalidades que ainda não foram implementadas.
-
-## Executar
-
-Abra `index.html` em um navegador. Para completar o layout planejado, será necessário criar e conectar uma folha de estilos CSS.
+A página possui estrutura HTML e folha de estilos responsiva. O projeto permanece como exercício acadêmico de front-end, sem integração com serviços de reservas, formulários de contato ou backend.
 
 ---
 
