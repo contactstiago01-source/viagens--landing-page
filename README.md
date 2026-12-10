@@ -1,32 +1,40 @@
-# TripMe — Landing Page de Viagens
+# TripMe | Landing Page de Viagens
 
-> **Categoria:** Estudos e projetos acadêmicos  
-> **Área:** desenvolvimento web — HTML e CSS  
-> **Contexto:** atividade prática de aprendizado.
+**Categoria:** Projeto acadêmico  
+**Área:** Desenvolvimento Web | HTML e CSS
 
-Projeto desenvolvido durante os estudos de desenvolvimento web, com o objetivo de praticar a criação de uma landing page para apresentação de destinos turísticos e conteúdo relacionado a viagens.
+Projeto de estudo voltado à estruturação de uma landing page temática de viagens. O exercício trabalha a organização de conteúdo em seções e a construção de uma página de apresentação.
 
-## Seções trabalhadas
-- Banner de apresentação;
-- Minha Viagem;
-- Nos Encontre;
+## Seções planejadas no projeto
+
+- Banner de apresentação.
+- Minha Viagem.
+- Nos Encontre.
 - Conselhos.
 
-## Estrutura
-- `index.html` — estrutura da página.
-- `style.css` — folha de estilos planejada para a apresentação visual.
+## Tecnologias e conceitos
 
-## Aprendizados
-- Estruturação de páginas com HTML;
-- Organização de conteúdo em seções;
-- Noções de layout e apresentação visual;
-- Separação entre estrutura e estilos.
+- HTML5 e estrutura semântica.
+- Organização de conteúdo em seções.
+- Fundamentos de layout e apresentação visual.
+- Separação entre estrutura HTML e estilos CSS.
 
-## Estado atual
-O HTML está preservado em `index.html`. O repositório ainda não contém o arquivo `style.css`; a página pode ser aberta no navegador, mas precisa dessa folha de estilos para completar a apresentação visual.
+## Estrutura atual
+
+```text
+viagens--landing-page/
+├── index.html
+└── README.md
+```
+
+## Estado do projeto
+
+O arquivo HTML está preservado. **A folha de estilos CSS ainda não foi adicionada ao repositório**, portanto a apresentação visual está incompleta. Esta observação documenta o estado real do código, sem indicar funcionalidades que ainda não foram implementadas.
 
 ## Executar
-Abra `index.html` em um navegador.
+
+Abra `index.html` em um navegador. Para completar o layout planejado, será necessário criar e conectar uma folha de estilos CSS.
 
 ---
-Projeto acadêmico de aprendizado — Tiago Caetano Melo.
+
+Projeto acadêmico de **Tiago Caetano Melo**.
